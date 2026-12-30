@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=0782df02-1358-4a34-8229-1ebb4db2bacf
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pragadees Edits — Video Portfolio</title>
+<meta name="description" content="Pragadees Edits is a video editing portfolio. 26 films across documentary, motion design, brand, real estate, CGI and social formats.">
+<meta name="theme-color" content="#07080d">
+<meta property="og:title" content="Pragadees Edits — Video Portfolio">
+<meta property="og:description" content="26 films, from investigative documentaries to motion design, brand films, CGI ads and real estate.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pragadees-edits.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<script>var PE_FIG = "2"; document.body.classList.add("fig2");</script>
+<a class="skip" href="#work">Skip to the work</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Pragadees Edits, back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9.5v13l10.5-6.5z" fill="currentColor"/></svg>
+    <span>Pragadees <em>Edits</em></span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#styles">Styles</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Introduction">
+    <img class="me me-back" src="/img/pragadees.png" alt="" aria-hidden="true" decoding="async">
+    <img class="me me-front" src="/img/pragadees.png" alt="" aria-hidden="true" decoding="async">
+    <canvas id="stage" aria-label="A turning ring of film posters. Click a poster to play it." role="img"></canvas>
+    <div class="hero-copy">
+      <p class="eyebrow reveal-line"><span>Video editor · Documentaries & test films 2026</span></p>
+      <h1 class="title">
+        <span class="line"><span class="w">Pragadees</span></span>
+        <span class="line"><span class="w accent">Edits</span></span>
+      </h1>
+      <p class="lede reveal-line"><span>26 films, from investigative documentaries to CGI billboards. Every craft of the edit: pacing, type, sound and finish.</span></p>
+      <div class="cta reveal-line"><span>
+        <a class="btn primary" href="#work">See the work</a>
+        <button class="btn ghost" type="button" id="playReel">Play a random film</button>
+      </span></div>
+    </div>
+    <p class="hint" aria-hidden="true">Drag the ring · click a poster</p>
+    <div class="scrollcue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="stats" aria-label="At a glance">
+    <div class="stat"><b data-count="26">26</b><span>films</span></div>
+    <div class="stat"><b data-count="29">29</b><span>cuts, wide and vertical</span></div>
+    <div class="stat"><b data-count="3">3</b><span>new documentaries</span></div>
+    <div class="stat"><b data-count="6">6</b><span>vertical reels</span></div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="workTitle">
+    <div class="section-head">
+      <p class="eyebrow">Selected work</p>
+      <h2 id="workTitle">Every style, <em>one reel at a time</em></h2>
+    </div>
+    <div class="filters" role="tablist" aria-label="Filter the work" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="styles" id="styles" aria-labelledby="stylesTitle">
+    <div class="section-head">
+      <p class="eyebrow">Styles we cut</p>
+      <h2 id="stylesTitle">A library of looks, <em>ready for your story</em></h2>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="track" id="track1"></div></div>
+    <div class="marquee reverse" aria-hidden="true"><div class="track" id="track2"></div></div>
+    <ol class="style-list" id="styleList"></ol>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="about-card">
+      <p class="eyebrow">About</p>
+      <h2 id="aboutTitle">Made to <em>learn the craft</em></h2>
+      <p>Pragadees Edits is my video editing portfolio. The documentaries at the top are researched, written, voiced and cut end to end. The rest are test films I made to master a style: the pacing, the type, the sound and the finish that each format needs.</p>
+      <p>The brands, products and people in these films are made up, unless a credit below says otherwise. Synthetic voices are labelled in the films where they are used.</p>
+      <h3>Credits</h3>
+      <ul class="credits" id="credits"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>© 2026 Pragadees Edits</p>
+  <p>Fonts: Bricolage Grotesque, Inter and Instrument Serif (SIL Open Font License) · 3D by three.js (MIT)</p>
+</footer>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-labelledby="pTitle" hidden>
+  <div class="player-bg" data-close></div>
+  <div class="player-box">
+    <button class="icon close" type="button" data-close aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="screen" id="screen"><video id="video" controls playsinline preload="metadata"></video></div>
+    <div class="meta">
+      <p class="eyebrow" id="pNum"></p>
+      <h2 id="pTitle"></h2>
+      <p class="pstyle" id="pStyle"></p>
+      <div class="cuts" id="pCuts" role="tablist" aria-label="Versions"></div>
+      <p id="pText"></p>
+      <p class="made" id="pMade"></p>
+      <p class="credit" id="pCredit"></p>
+      <div class="pnav">
+        <button class="icon" type="button" id="prev" aria-label="Previous film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <button class="icon" type="button" id="next" aria-label="Next film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="/js/data.js"></script>
+<script src="/js/app.js"></script>
+<script src="/js/hero.js" defer></script>
+<script>
+  addEventListener("DOMContentLoaded", function () {
+    var c = document.getElementById("stage");
+    if (window.PMHero && window.PM_WORKS) {
+      var started = window.PMHero.startHero(c, window.PM_WORKS, function (id) { window.PMOpen(id); });
+      if (!started) document.body.classList.add("no3d");
+    } else document.body.classList.add("no3d");
+  });
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="0782df02-1358-4a34-8229-1ebb4db2bacf" data-app-host="app.netlify.com" data-account-tier="free"></script>
